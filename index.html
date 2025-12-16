@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-brand>Kawfe Premium</title>
+  <meta name="description" content="Kawfe Premium — Coupe à domicile. Réservation WhatsApp, zone d’intervention, prestations." />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="logo" aria-hidden="true"></span>
+        <span data-brand>Kawfe Premium</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#realisations">Réalisations</a>
+        <a href="#prestations">Prestations</a>
+        <a href="#zone">Zone</a>
+        <a href="#avis">Avis</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="card hero-left">
+          <h1 data-brand>Kawfe Premium</h1>
+          <p class="subtitle" data-tagline>Coupe à domicile • Saint-Ouen-l’Aumône</p>
+
+          <div class="actions">
+            <a class="btn primary" data-wa href="#" target="_blank" rel="noopener">Réserver sur WhatsApp</a>
+            <a class="btn" href="#prestations">Voir les prestations</a>
+          </div>
+
+          <div id="heroBadges" class="badges"></div>
+
+          <div class="hr"></div>
+          <div class="small">Simple : choisis une prestation → réserve (WhatsApp) → paiement (Stripe plus tard).</div>
+        </div>
+
+        <div class="card carousel" id="realisations">
+          <div style="display:flex; align-items:flex-end; justify-content:space-between; gap:10px;">
+            <div>
+              <div class="small" style="opacity:.9;">Portfolio</div>
+              <div id="carouselTitle" style="font-weight:900; font-size:20px; letter-spacing:-.2px;">Réalisations</div>
+            </div>
+            <div class="small">Swipe / Auto</div>
+          </div>
+
+          <div class="carousel-frame" id="carouselFrame" style="margin-top:12px;">
+            <div class="carousel-track" id="carouselTrack"></div>
+          </div>
+
+          <div class="carousel-ui">
+            <div class="dots" id="carouselDots"></div>
+            <div class="ctrls">
+              <button class="ctrl" id="prevBtn" aria-label="Précédent">‹</button>
+              <button class="ctrl" id="nextBtn" aria-label="Suivant">›</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="prestations" class="section">
+      <h2>Prestations</h2>
+      <div id="servicesGrid" class="grid-3"></div>
+      <div class="small" style="margin-top:10px;">Le bouton <strong>“Réserver & payer”</strong> est prêt : tu remplaceras les liens Stripe dans <code>config.json</code>.</div>
+    </section>
+
+    <section id="zone" class="section">
+      <h2>Zone d’intervention</h2>
+      <div class="card map-wrap">
+        <iframe id="mapFrame" class="map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="small" style="margin-top:10px;">Déplacement gratuit dans 10 km autour de Saint-Ouen-l’Aumône. +10€ tous les 5 km au-delà.</div>
+      </div>
+    </section>
+
+    <section id="avis" class="section">
+      <h2>Avis clients</h2>
+      <div id="reviewsGrid" class="grid-3"></div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="card" style="padding:18px;">
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+          <div>
+            <div style="font-weight:900;">Réservation rapide</div>
+            <div class="small">WhatsApp : <span style="color:rgba(245,245,247,.88);">06 62 07 29 50</span></div>
+          </div>
+          <div class="actions" style="margin:0;">
+            <a class="btn primary" data-wa href="#" target="_blank" rel="noopener">Réserver sur WhatsApp</a>
+            <a class="btn" href="#top">Haut de page</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="small">© <span id="year"></span> <span data-brand>Kawfe Premium</span></div>
+      <div class="small" style="margin-top:8px;">Site statique GitHub + Vercel.</div>
+    </footer>
+  </main>
+
+  <!-- Important: config.js permet que ça marche même si tu ouvres index.html directement -->
+  <script src="./config.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>
